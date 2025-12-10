@@ -56,7 +56,7 @@ cp .env .env
 
 4. Update `.env` with your database credentials:
 ```env
-PORT=3000
+PORT=5000
 DB_USERNAME=root
 DB_PASSWORD=yourpassword
 DB_DATABASE=restaurant_search
@@ -104,7 +104,7 @@ npm run dev
 
 **Example Request:**
 ```bash
-curl "http://localhost:3000/search/dishes?name=biryani&minPrice=150&maxPrice=300"
+curl "http://localhost:5000/search/dishes?name=biryani&minPrice=150&maxPrice=300"
 ```
 
 **Example Response:**
@@ -188,13 +188,13 @@ Test the API using curl, Postman, or any HTTP client:
 
 ```bash
 # Search for biryani
-curl "http://localhost:3000/search/dishes?name=biryani&minPrice=150&maxPrice=300"
+curl "http://localhost:5000/search/dishes?name=biryani&minPrice=150&maxPrice=300"
 
 # Search for pizza
-curl "http://localhost:3000/search/dishes?name=pizza&minPrice=200&maxPrice=500"
+curl "http://localhost:5000/search/dishes?name=pizza&minPrice=200&maxPrice=500"
 
 # Search for burger
-curl "http://localhost:3000/search/dishes?name=burger&minPrice=50&maxPrice=150"
+curl "http://localhost:5000/search/dishes?name=burger&minPrice=50&maxPrice=150"
 ```
 
 ## License
